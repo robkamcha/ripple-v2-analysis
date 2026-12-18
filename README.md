@@ -7,10 +7,9 @@ benchmarks their speed.
 ## Make the paper figures and tables
 
 The figures and tables are made from saved results in `outdir/`, which is not tracked. Download
-`ripple-v2-figure-data.zip` from the
-[`data-v1` release](https://github.com/robkamcha/ripple-v2-analysis/releases/tag/data-v1) of this
-repository (the data will move to Zenodo), and extract it in the repository root, or regenerate
-the results with the studies below. Then:
+`ripple-v2-figure-data.zip` from the data release on Zenodo,
+[10.5281/zenodo.25345474](https://doi.org/10.5281/zenodo.25345474), and extract it in the
+repository root, or regenerate the results with the studies below. Then:
 
 ```bash
 uv venv --python 3.12 .venv
@@ -50,7 +49,7 @@ with ripplegw `0.5.0.dev3` (BBH) and `0.6.0.dev4` (BNS, NSBH).
 | 6 | Accuracy of the MSA root R_m against mpmath, and its effect on the waveform | `scripts/analysis/msa/` |
 
 `scripts.reproduce_paper` leaves out only the corner plot of study 4, whose posteriors are a
-separate archive.
+separate download.
 
 Each study has its own package list in `environments/`, because they need different versions of
 ripple and LALSuite. Run all commands from the repository root.
@@ -114,9 +113,8 @@ posteriors for each parameter. `APPROXIMANT` selects `IMRPhenomXP_NRTidalv3` (de
 
 The sampler outputs are `outdir/pe/bilby/<label>_result.json` and
 `outdir/pe/jim/<label>_samples.npz`, with `<label>` such as `GW170817_XP_NRTidalv3`. The data
-release has the `IMRPhenomXP_NRTidalv3` pair in a second archive,
-`ripple-v2-pe-posteriors.zip`: extract it in the repository root instead of running the
-samplers.
+release has the `IMRPhenomXP_NRTidalv3` pair in a second archive, `ripple-v2-pe-posteriors.zip`:
+extract it in the repository root instead of running the samplers.
 
 With both outputs in place, this makes the paper's GW170817 corner plot,
 `GW170817_BNS_prec_comp_corner_smooth_interesting_posteriorV2`, in the environment of the figure
