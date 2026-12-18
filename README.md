@@ -164,11 +164,11 @@ All three scripts use the source parameters of the paper's BNS accuracy run for 
 
 ## Limitations
 
-- Values near machine precision depend on the CPU, so a rerun does not reproduce them digit for digit. This is especially apparent in MSA roots tests:
--- `root_substitution` does not reproduce LAL on every ill-conditioned draw: ripple's inputs to the
+Values near machine precision depend on the CPU, so a rerun does not reproduce them digit for digit. This is especially apparent in MSA roots tests:
+- `root_substitution` does not reproduce LAL on every ill-conditioned draw: ripple's inputs to the
   cubic can differ from LAL's in the last bits. LAL's own result on such draws also depends on
   the build and CPU, so `mm_std` need not equal the accuracy run's `overlap_loss`.
--- Likewise, `root_gap` evaluates a Python transcription of LAL's formula, so single points need
+- Likewise, `root_gap` evaluates a Python transcription of LAL's formula, so single points need
   not be what the compiled LAL computes.
 
 
