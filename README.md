@@ -34,7 +34,7 @@ The figures and tables are written to `plots/`. `configs/paper.json` lists the r
 ## ripple version
 
 All studies use ripple commit `e2a0b08` (branch `ripple-dev`), pinned in `environments/` and the
-run scripts. Two saved results in
+run scripts. This ensures that the results of this study remain reproducible as ripple continues its development. Two saved results in
 the data release are older: the GW170817 posteriors were made with `2c8d63b`, and the GPU timings
 with ripplegw `0.5.0.dev3` (BBH) and `0.6.0.dev4` (BNS, NSBH).
 
@@ -92,7 +92,7 @@ catalogues are downloaded on first use (the SXS cache is about 14 GB). The sweep
 and `sxs-bbh` takes a few hours on 32 cores. See `scripts/analysis/nr/BHNS.md` for the black hole-neutron
 star choices.
 
-### 3: speedup
+### 3: Speedup
 
 See `scripts/benchmarks/timing_comparison/README.md`. It needs a GPU for ripple.
 
@@ -126,7 +126,7 @@ scripts:
 .venv/bin/python -m scripts.figures.plot_gw170817
 ```
 
-### 6: the MSA root
+### 6: MSA roots
 
 ```bash
 uv venv --python 3.12 .venv-msa
@@ -162,17 +162,15 @@ All three scripts use the source parameters of the paper's BNS accuracy run for 
 `inputs/accuracy_draws.csv`, and the ET-D noise curve in `inputs/`. They write
 `root_gap_probe.csv`, `lal_roots_propagated.csv` and `lal_roots_rounding.csv` to `outdir/msa/`.
 
-## Known limitations
+## Limitations
 
-- `root_substitution` does not reproduce LAL on every ill-conditioned draw: ripple's inputs to the
+- Values near machine precision depend on the CPU, so a rerun does not reproduce them digit for digit. This is especially apparent in MSA roots tests:
+-- `root_substitution` does not reproduce LAL on every ill-conditioned draw: ripple's inputs to the
   cubic can differ from LAL's in the last bits. LAL's own result on such draws also depends on
   the build and CPU, so `mm_std` need not equal the accuracy run's `overlap_loss`.
-- Likewise, `root_gap` evaluates a Python transcription of LAL's formula, so single points need
+-- Likewise, `root_gap` evaluates a Python transcription of LAL's formula, so single points need
   not be what the compiled LAL computes.
-- LAL must be timed in a process pool: it holds the GIL for part of each call, so a thread pool
-  overstates the time per core.
-- Values near machine precision depend on the CPU, so a rerun does not reproduce them digit for
-  digit.
+
 
 ## For the authors
 
