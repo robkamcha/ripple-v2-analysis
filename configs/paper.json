@@ -1,0 +1,43 @@
+{
+  "waveforms": {
+    "bbh": ["IMRPhenomD", "IMRPhenomHM", "IMRPhenomPv2", "IMRPhenomXAS", "IMRPhenomXHM",
+            "IMRPhenomXP", "IMRPhenomXPHM"],
+    "bns": ["IMRPhenomD_NRTidalv2", "IMRPhenomPv2_NRTidalv2", "IMRPhenomXAS_NRTidalv3",
+            "IMRPhenomXP_NRTidalv3", "TaylorF2"],
+    "nsbh": ["IMRPhenomNSBH"],
+    "runs": {
+      "default": "waveforms/pycbc",
+      "patched": "waveforms/pycbc_mboff",
+      "xas_nrtidalv3": "waveforms/pycbc_mboff_xasnrt",
+      "maximised_olmax": "waveforms/olmax"
+    },
+    "model_runs": {
+      "IMRPhenomXHM": "patched",
+      "IMRPhenomXPHM": "patched",
+      "IMRPhenomXAS_NRTidalv3": "xas_nrtidalv3"
+    }
+  },
+  "modes": "modes/per_mode",
+  "nr": {
+    "inclination": [
+      "nr/nr_catalog_comparison_bbhAS_iota{iota}_rerun.csv",
+      "nr/nr_catalog_comparison_bbhP_iota{iota}_rerun.csv"
+    ],
+    "hybrids": [
+      "nr/nr_catalog_comparison_bns_hybrids_combined_f4096.csv",
+      "nr/nr_catalog_comparison_bns_hybrids_TF2_Pv2NRT_f4096.csv"
+    ],
+    "nsbh": "nr/nr_catalog_comparison_bhns.csv"
+  },
+  "speed": {
+    "gpu": "speed/gpu",
+    "lal": "speed/lal"
+  },
+  "msa": {
+    "draws": "inputs/accuracy_draws.csv",
+    "psd": "inputs/ET_D_psd.txt",
+    "root_gap": "msa/root_gap_probe.csv",
+    "lal_roots": "msa/lal_roots_propagated.csv",
+    "rounding": "msa/lal_roots_rounding.csv"
+  }
+}

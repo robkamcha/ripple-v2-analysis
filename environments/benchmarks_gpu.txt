@@ -1,0 +1,5 @@
+# Python packages for the ripple (GPU) side of scripts/benchmarks/. Python 3.12.
+#   uv pip install -r environments/benchmarks_gpu.txt
+jax[cuda12]
+ripplegw @ git+https://github.com/GW-JAX-Team/ripple.git@e2a0b081ff918243a29d7744c26477a138bacdd8
+numpy

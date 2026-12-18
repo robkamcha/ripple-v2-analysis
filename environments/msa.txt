@@ -1,0 +1,11 @@
+# Python packages for scripts/analysis/msa/. Python 3.12.
+#   uv pip install -r environments/msa.txt
+# ripple is pinned as in the other studies; lalsuite to the version the saved results were made with.
+ripplegw @ git+https://github.com/GW-JAX-Team/ripple.git@e2a0b081ff918243a29d7744c26477a138bacdd8
+lalsuite==7.26.16
+jax==0.12.1
+mpmath==1.4.1
+numpy==2.5.5
+# pandas 3 parses the draws file slightly differently, and LAL's root error depends on the last
+# bits of its inputs.
+pandas==2.3.3

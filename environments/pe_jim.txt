@@ -1,0 +1,12 @@
+# Python packages for the jim (ripple, GPU) run of scripts/analysis/pe/. Python 3.12.
+#   uv venv --python 3.12 .venv-pe-jim
+#   uv pip install --python .venv-pe-jim/bin/python -r environments/pe_jim.txt
+# bilby is here for its noise-curve data files.
+jax[cuda12]
+jimgw @ git+https://github.com/GW-JAX-Team/Jim.git@9c3e4dc63b02d2db33a7becf3f21cb1235884239
+ripplegw @ git+https://github.com/GW-JAX-Team/ripple.git@e2a0b081ff918243a29d7744c26477a138bacdd8
+bilby==2.8.2
+gwpy
+corner
+matplotlib
+numpy

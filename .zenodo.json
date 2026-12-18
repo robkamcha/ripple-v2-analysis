@@ -1,0 +1,77 @@
+{
+  "title": "Analysis code for: New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation",
+  "upload_type": "software",
+  "license": "gpl-3.0-or-later",
+  "creators": [
+    {
+      "name": "Chan, Robin",
+      "orcid": "0009-0004-1594-7501",
+      "affiliation": "Royal Observatory of Belgium, Uccle, Belgium; Department of Physics & Astronomy, Ghent University, Ghent, Belgium"
+    },
+    {
+      "name": "Narola, Harsh",
+      "orcid": "0000-0001-9161-7919",
+      "affiliation": "Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University, Utrecht, The Netherlands; Nikhef – National Institute for Subatomic Physics, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "Ng, Thomas C. K.",
+      "orcid": "0000-0002-9491-1598",
+      "affiliation": "Nikhef – National Institute for Subatomic Physics, Amsterdam, The Netherlands; Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University, Utrecht, The Netherlands"
+    },
+    {
+      "name": "Wong, Isaac C. F.",
+      "orcid": "0000-0003-2166-0027",
+      "affiliation": "Leuven Gravity Institute, KU Leuven, Leuven, Belgium; Department of Electrical Engineering (ESAT), STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics, KU Leuven, Leuven, Belgium"
+    },
+    {
+      "name": "Wouters, Thibeau",
+      "orcid": "0009-0006-2797-3808",
+      "affiliation": "Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University, Utrecht, The Netherlands; Nikhef – National Institute for Subatomic Physics, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "Ricca, Leonardo",
+      "orcid": "0009-0002-1638-0610",
+      "affiliation": "Centre for Cosmology, Particle Physics and Phenomenology (CP3), Université Catholique de Louvain, Louvain-la-Neuve, Belgium"
+    },
+    {
+      "name": "Leong, Samson H. W.",
+      "orcid": "0000-0003-0470-282X",
+      "affiliation": "Department of Physics, The Chinese University of Hong Kong, Sha Tin, Hong Kong"
+    },
+    {
+      "name": "Prathaban, Metha",
+      "orcid": "0009-0004-1672-4086",
+      "affiliation": "School of Mathematical Sciences, University of Southampton, Southampton, United Kingdom"
+    },
+    {
+      "name": "Alvey, James",
+      "orcid": "0000-0003-2020-0803",
+      "affiliation": "Kavli Institute for Cosmology, University of Cambridge, Cambridge, United Kingdom; Institute of Astronomy, University of Cambridge, Cambridge, United Kingdom"
+    },
+    {
+      "name": "Gittins, Fabian",
+      "orcid": "0000-0002-9439-7701",
+      "affiliation": "William H. Miller III Department of Physics and Astronomy, Johns Hopkins University, Baltimore, USA; Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University, Utrecht, The Netherlands; Nikhef – National Institute for Subatomic Physics, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "Van Den Broeck, Chris",
+      "orcid": "0000-0001-6800-4006",
+      "affiliation": "Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University, Utrecht, The Netherlands; Nikhef – National Institute for Subatomic Physics, Amsterdam, The Netherlands"
+    },
+    {
+      "name": "Bertrand, Bruno",
+      "orcid": "0000-0003-4538-1452",
+      "affiliation": "Royal Observatory of Belgium, Uccle, Belgium"
+    },
+    {
+      "name": "Ghosh, Archisman",
+      "orcid": "0000-0003-0423-3533",
+      "affiliation": "Department of Physics & Astronomy, Ghent University, Ghent, Belgium"
+    },
+    {
+      "name": "Janquart, Justin",
+      "orcid": "0000-0003-2888-7152",
+      "affiliation": "Royal Observatory of Belgium, Uccle, Belgium; Centre for Cosmology, Particle Physics and Phenomenology (CP3), Université Catholique de Louvain, Louvain-la-Neuve, Belgium"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Python packages for scripts/analysis/pe/: data download, bilby run and comparison. Python 3.12.
+#   uv venv --python 3.12 .venv-pe-bilby
+#   uv pip install --python .venv-pe-bilby/bin/python -r environments/pe_bilby.txt
+bilby==2.8.2
+dynesty==3.1.0
+lalsuite==7.26.15
+gwpy
+h5py
+astropy
+corner
+matplotlib
+numpy
+pandas
+scipy

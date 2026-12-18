@@ -1,0 +1,15 @@
+# Python packages for scripts/analysis/nr/. Python 3.12.
+#   uv pip install -r environments/nr.txt
+# The drivers also need a ripple source checkout (for the ET-D PSD), at ./ripple or $RIPPLE_SRC.
+# The SXS scripts import ripple from a checkout instead, which run_nr.sh makes at the same commit.
+# The other versions are those the saved results were reproduced with.
+jax==0.12.1
+ripplegw @ git+https://github.com/GW-JAX-Team/ripple.git@e2a0b081ff918243a29d7744c26477a138bacdd8
+flatbuffers==26.12.11
+h5py==3.16.0
+lalsuite==8.0.2
+numpy==2.5.5
+pycbc==2.12.1
+quaternionic==1.0.18
+scipy==1.18.1
+sxs==2026.0.8

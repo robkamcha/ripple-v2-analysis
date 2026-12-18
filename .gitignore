@@ -1,0 +1,23 @@
+# Saved results and regenerated figures
+/outdir/
+/plots/
+/data/
+
+# Benchmark output, written next to the harnesses
+/scripts/benchmarks/**/results*/
+/scripts/benchmarks/figures/
+/scripts/analysis/nr/bhns_lambda.json
+
+# Source checkouts and environments
+/ripple/
+.venv*/
+
+# Python and tool caches
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Logs
+*.log
+*.out
+logs/

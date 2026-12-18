@@ -1,0 +1,17 @@
+diff --git a/tests/cross_validation/reference/lal.py b/tests/cross_validation/reference/lal.py
+index bd99912..3e9d020 100644
+--- a/tests/cross_validation/reference/lal.py
++++ b/tests/cross_validation/reference/lal.py
+@@ -301,6 +301,12 @@ class LALBackend:
+             quad2 = lalsim.SimUniversalRelationQuadMonVSlambda2Tidal(l2)
+             lalsim.SimInspiralWaveformParamsInsertdQuadMon1(laldict, quad1 - 1)
+             lalsim.SimInspiralWaveformParamsInsertdQuadMon2(laldict, quad2 - 1)
++            if waveform == "IMRPhenomXAS_NRTidalv3":
++                # LAL builds XAS_NRTidalv3 by calling its XHM generator with only the
++                # (2,2) mode on, so it multibands (PhenomXHMThresholdMband=1e-3: coarse
++                # grid + interpolation).  ripple does not; the interpolation alone costs
++                # ~1e-14 (median) to 1e-12 against ripple, growing with total mass.
++                lalsim.SimInspiralWaveformParamsInsertPhenomXHMThresholdMband(laldict, 0.0)
+             hp, hc = lalsim.SimInspiralChooseFDWaveform(
+                 m1_kg,
+                 m2_kg,

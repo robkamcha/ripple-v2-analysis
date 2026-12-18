@@ -1,0 +1,7 @@
+# Python packages for the LALSuite (CPU) side of scripts/benchmarks/. Python 3.12: lalsuite
+# has no 3.13 wheels. LALSuite 8.0.0 is the version of the saved timings.
+#   uv pip install -r environments/benchmarks_cpu.txt
+lalsuite==8.0.0
+ripplegw @ git+https://github.com/GW-JAX-Team/ripple.git@e2a0b081ff918243a29d7744c26477a138bacdd8
+numpy
+matplotlib
