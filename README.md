@@ -1,7 +1,7 @@
 # ripple-v2-analysis
 
-Analysis code for the [ripple](https://github.com/GW-JAX-Team/ripple) paper. It compares ripple
-waveforms with LALSuite and with numerical relativity, studies where the two codes differ, and
+Analysis code for the paper *"New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation"* [[2612.26995](https://arxiv.org/abs/2612.26995)]. It compares [ripple](https://github.com/GW-JAX-Team/ripple)
+waveforms with LALSuite and numerical relativity, studies where the two codes differ, and
 benchmarks their speed.
 
 ## Make the paper figures and tables
