@@ -6,9 +6,10 @@ benchmarks their speed.
 
 ## Make the paper figures and tables
 
-The figures and tables are made from saved results in `outdir/`, which is not tracked. Extract the data
-release, `ripple-v2-figure-data.zip`, in the repository root (it is not on Zenodo yet), or
-regenerate the results with the studies below. Then:
+The figures and tables are made from saved results in `outdir/`, which is not tracked. Download
+`ripple-v2-figure-data.zip` from the data release on Zenodo,
+[10.5281/zenodo.25345474](https://doi.org/10.5281/zenodo.25345474), and extract it in the
+repository root, or regenerate the results with the studies below. Then:
 
 ```bash
 uv venv --python 3.12 .venv
